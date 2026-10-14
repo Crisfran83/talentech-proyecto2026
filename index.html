@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/
+all.min.css">>
+</head>
+<body>
+      <!-- HEADER & LISTA DE NAVEGACIÓN  -->
+    <header>
+        <nav>
+            <ul><li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#reseñas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#"><i class="fas fa-solid fa-cart-shopping"></i>Carrito</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-seccion">
+         <h1>Bienvenidos a Nuestro Sitio Web</h1>
+         <p>Pagina en mantenimiento.</p>
+        </section> 
+        <!-- SECCIÓN PRODUCTOS: RESPONSIVO CON FLEXBOX  -->
+        <section id="productos">
+            <h2 style="text-align: center; margin-top: 2rem;">Nuestros Productos</h2>
+            <div class="productos-container">
+
+                <article class="producto-card">
+                    <h3>Producto 1</h3>
+                    <p>Descripción breve del artículo de muestra.</p>
+                </article>
+                <article class="producto-card">
+                    <h3>Producto 2</h3>
+                    <p>Descripción breve del artículo de muestra.</p>
+                </article>
+                <article class="producto-card">
+                    <h3>Producto 3</h3>
+                    <p>Descripción breve del artículo de muestra.</p>
+                </article>
+                <article class="producto-card">
+                    <h3>Producto 4</h3>
+                    <p>Descripción breve del artículo de muestra.</p>
+                </article>
+                <article class="producto-card">
+                    <h3>Producto 5</h3>
+                    <p>Descripción breve del artículo de muestra.</p>
+                </article>
+                <article class="producto-card">
+                    <h3>Producto 6</h3>
+                    <p>Descripción breve del artículo de muestra.</p>
+                </article>
+                <article class="producto-card">
+                    <h3>Producto 7</h3>
+                    <p>Descripción breve del artículo de muestra.</p>
+                </article>
+                <article class="producto-card">
+                    <h3>Producto 8</h3>
+                    <p>Descripción breve del artículo de muestra.</p>
+                </article>
+                
+            </div>
+        </section>
+
+        <!-- SECCIÓN RESEÑAS: RESPONSIVO CON GRID -->
+        <section id="reseñas">
+            <h2 style="text-align: center; margin-top: 2rem;">Reseñas de Clientes</h2>
+            <div class="reseñas-grid">
+                <div class="reseña-item">
+                    <p>"Excelente servicio y atención al cliente. Muy recomendado."</p>
+                    <strong>- Juan Pérez</strong>
+                </div>
+                <div class="reseña-item">
+                    <p>"Los productos llegaron rápido y con una calidad impecable."</p>
+                    <strong>- María López</strong>
+                </div>
+                <div class="reseña-item">
+                    <p>"Exelente producto, lo recomiendo ampliamente."</p>
+                    <strong>- Carlos Gómez</strong>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <!-- FOOTER  -->
+    <footer>
+        
+         <!-- SECCIÓN CONTACTO: ADAPTABLE -->
+          <section id="contacto" class="contacto-seccion">
+             <h2 style=" margin-bottom: 1.5rem;">Contáctanos</h2>
+
+              <div class="contacto-contenedor">
+
+                   <form action="https://formspree.io/f/xrpeplyz" method="POST" class="contacto-form">
+                      <input type="text" name="Tu Nombre" placeholder="Tu Nombre" required>
+                      <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                      <button type="submit">Enviar Mensaje</button>
+                   </form>
+
+                 <div class="mapa-contenedor">
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.727841029235!2d-58.46095812490176!3d-34.56044565521308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb5d4b986763b%3A0x2ecda0525bdd05e7!2sAv.%20Cabildo%202280%2C%20C1428AAR%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1791928494786!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+
+            </div>
+
+
+           </section>
+        
+
+           <div class="columna">
+                <h4>Contacto</h4>
+             <ul>
+                 <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@talentotech.com.ar">info@talentotech.com.ar</a></li>
+                 <li><i class="fa-solid fa-phone"></i><a href="tel:+541145550001"> +54 11 4555-0001</a></li>
+                 <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/5491145550003" target="_blank"> +54 9 11 4555-0003</a></li>
+                 <li><i class="fa-solid fa-location-dot"></i><a href="https://maps.google.com/?q=Av. Cabildo 2280, CABA - Argentina" target="_blank"> Av. Cabildo 2280, CABA - Argentina</a></li>
+             </ul>
+           </div>
+
+          <p>&copy; 2026 Pre-Entrega de Proyecto - Todos los derechos reservados.</p>
+     
+    </footer>
+
+    
+</body>
+</html>
