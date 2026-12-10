@@ -1,108 +1,137 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TalentoTech Store - Inicio</title>
-    
-    <!-- Fuente Poppins completa -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
-    
-    <!-- Iconos Font Awesome completos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    
-    <!-- Ruta corregida subiendo un nivel con ../ -->
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TalentoTech Store </title>
+<link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css" >
+
 </head>
 <body>
 
-    <!-- HEADER & LISTA DE NAVEGACIÓN -->
-    <header>
-        <div class="contenedor barra-nav">
-            <div class="logo">Talento<span>Tech</span> Store</div>
-            <nav>
-                <ul>
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#productos">Productos</a></li>
-                    <li><a href="#reseñas">Reseñas</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
-                    <li>
-                        <a href="finalizar.html">
-                            <i class="fa-solid fa-cart-shopping"></i> Carrito
-                            <span id="contador-carrito" class="contador">0</span>
-                        </a>
-                    </li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+<!-- ==================== HEADER ==================== -->
+<header>
+  <div class="contenedor barra-nav">
+    <div class="logo">Talento<span>Tech</span> Store</div>
 
-    <main>
-        <section id="inicio" class="hero-seccion">
-            <h1>Bienvenidos a Nuestro Sitio Web</h1>
-            <p>Encontrá los mejores productos al mejor precio.</p>
-        </section>
+    <nav>
+      <ul class="menu">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="clientes.html">Clientes</a></li>
+        <li><a href="#">Ofertas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li>
+          <a href="finalizar.html" class="icono-carrito">
+            <i class="fa-solid fa-cart-shopping"></i> Carrito
+            <span id="contador-carrito" class="contador">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    
+  </div>
+</header>
 
-        <!-- SECCIÓN PRODUCTOS -->
-        <section id="productos" class="contenedor">
-            <h2 class="titulo-seccion">Nuestros Productos</h2>
-            <div id="grilla-productos"></div>
-        </section>
+<!-- ==================== MAIN ==================== -->
+<main>
 
-        <!-- SECCIÓN RESEÑAS -->
-        <section id="reseñas" class="contenedor">
-            <h2 class="titulo-seccion">Reseñas de Clientes</h2>
-            <div class="reseñas-grid">
-                <div class="reseña-item">
-                    <p>"Excelente servicio y atención al cliente. Muy recomendado."</p>
-                    <strong>- Juan Pérez</strong>
-                </div>
-                <div class="reseña-item">
-                    <p>"Los productos llegaron rápido y con una calidad impecable."</p>
-                    <strong>- María López</strong>
-                </div>
-                <div class="reseña-item">
-                    <p>"Excelente producto, lo recomiendo ampliamente."</p>
-                    <strong>- Carlos Gómez</strong>
-                </div>
-            </div>
-        </section>
-    </main>
+  <!-- Banner de bienvenida -->
+  <section class="hero">
+    <h1>Nueva temporada 2026</h1>
+    <p>Ropa urbana para programar cómodo. Envío gratis a todo el país.</p>
+    <a href="#productos" class="boton">Ver productos</a>
+  </section>
 
-    <!-- FOOTER -->
-    <footer>
-        <section id="contacto" class="contacto-seccion">
-            <h2 style="margin-bottom: 1.5rem;">Contáctanos</h2>
-            <div class="contacto-contenedor">
-                <form action="https://formspree.io" method="POST" class="contacto-form">
-                    <input type="text" name="nombre" placeholder="Tu Nombre" required>
-                    <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
-                    <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
-                    <button type="submit">Enviar Mensaje</button>
-                </form>
+  <!-- Seccion de productos (se arma con JavaScript) -->
+  <section id="productos" class="contenedor">
+    <h2 class="titulo-seccion">Nuestros productos</h2>
 
-                <div class="mapa-contenedor">
-                    <iframe src="https://www.google.com/maps?q=Obelisco%20de%20Buenos%20Aires&z=16&output=embed" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                </div>
-            </div>
-        </section>
+    <!-- Las cards se crean con JavaScript con los productos que trae js/productos.js desde la Fake Store API -->
+    <div id="grilla-productos" class="grilla-productos"></div>
+  </section>
 
-        <div class="columna">
-            <h4>Contacto</h4>
-            <ul>
-                <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@talentotech.com.ar">info@talentotech.com.ar</a></li>
-                <li><i class="fa-solid fa-phone"></i> <a href="tel:+541145550001">+54 11 4555-0001</a></li>
-                <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me" target="_blank">+54 9 11 4555-0003</a></li>
-                <li><i class="fa-solid fa-location-dot"></i> <a href="https://google.com" target="_blank">Av. Cabildo 2280, CABA - Argentina</a></li>
-            </ul>
-        </div>
-        <p class="copyright">&copy; 2026 TalentoTech Store - Todos los derechos reservados.</p>
-    </footer>
+  <!-- Seccion de contacto: datos a la izquierda, mapa a la derecha -->
+  <section id="contacto" class="contenedor">
+    <h2 class="titulo-seccion">Donde encontrarnos</h2>
 
-    <!-- LIBRERÍA SWEETALERT2 COMPLETA -->
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
+    <div class="bloque-contacto">
+
+      <!-- Columna de datos -->
+      <div class="datos-contacto">
+        <h3>Local central</h3>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> Av. 9 de Julio s/n, Obelisco - CABA</li>
+          <li><i class="fa-solid fa-clock"></i> Lunes a sabados de 10 a 20 hs</li>
+        </ul>
+
+        <h3>Telefonos</h3>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> Ventas: <a href="tel:+541145550001">+54 11 4555-0001</a></li>
+          <li><i class="fa-solid fa-headset"></i> Posventa: <a href="tel:+541145550002">+54 11 4555-0002</a></li>
+          <li><i class="fa-brands fa-whatsapp"></i> WhatsApp: <a href="tel:+5491145550003">+54 9 11 4555-0003</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@talentotech.com.ar">info@talentotech.com.ar</a></li>
+        </ul>
+        <p class="nota">* Datos de contacto ficticios, solo de ejemplo.</p>
+      </div>
+
+      <!-- Columna del mapa: iframe de Google Maps  -->
+      <div class="mapa">
+        <iframe
+          src="https://www.google.com/maps?q=Obelisco%20de%20Buenos%20Aires&z=16&output=embed"
+          title="Mapa del Obelisco de Buenos Aires"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="contenedor footer-columnas">
+
+    <!-- Columna 1: sobre la tienda -->
+    <div class="columna">
+      <h4>TalentoTech Store</h4>
+      <p>Tienda de ropa creada como ejemplo para el curso de
+         Desarrollo Web de TalentoTech.</p>
+    </div>
+
+    <!-- Columna 2: contacto -->
+    <div class="columna">
+      <h4>Contacto</h4>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i> info@talentotech.com.ar</li>
+        <li><i class="fa-solid fa-phone"></i> +54 11 4555-0001</li>
+        <li><i class="fa-brands fa-whatsapp"></i> +54 9 11 4555-0003</li>
+        <li><i class="fa-solid fa-location-dot"></i> Obelisco, CABA - Argentina</li>
+      </ul>
+    </div>
+
+    <!-- Columna 3: redes sociales con iconos de Font Awesome -->
+    <div class="columna">
+      <h4>Seguinos</h4>
+      <p>@talentotech</p>
+      <div class="redes">
+        <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" title="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="copyright">&copy; 2026 TalentoTech Store </p>
+</footer>
+
+<!-- SweetAlert2: libreria para mostrar alertas lindas -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
 
     <!-- SCRIPTS DEL PROYECTO CON RUTA ../js/ -->
     <script src=".vscode\js/productos.js"></script>
@@ -110,4 +139,3 @@
     <script src=".vscode\js/index.js"></script>
 </body>
 </html>
-
